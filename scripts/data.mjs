@@ -12,8 +12,17 @@ export const PERSON = {
 
 export const PROJECTS = [
   {
-    name: "Vigil",
+    name: "Neem",
     grid: "A1",
+    glyph: "compare",
+    line: "Compare two sets of AI responses and catch regressions: on-device MiniLM similarity, number-drift checks and human review, all in the browser.",
+    stack: "ONNX Runtime Web · MiniLM · Supabase · Gemini",
+    href: "https://neem-ai.vercel.app",
+    label: "neem-ai.vercel.app",
+  },
+  {
+    name: "Vigil",
+    grid: "A2",
     glyph: "spike",
     line: "A calm real-time observability console: logs, metrics, traces and alerts — with a landing page that replays a night shift on scroll.",
     stack: "React 19 · TanStack Start · Motion · Canvas",
@@ -22,7 +31,7 @@ export const PROJECTS = [
   },
   {
     name: "Murmur",
-    grid: "A2",
+    grid: "B1",
     glyph: "flock",
     line: "A collaborative whiteboard that never falls apart: a CRDT sync engine written by hand, proven to converge through lag, loss and storms.",
     stack: "CRDT · TypeScript · Canvas · WebSockets",
@@ -31,7 +40,7 @@ export const PROJECTS = [
   },
   {
     name: "Askbase",
-    grid: "B1",
+    grid: "B2",
     glyph: "receipt",
     line: "Ask your business data anything. Plain English to SQL with Claude, executed by DuckDB inside the browser — rows never leave the tab.",
     stack: "DuckDB-WASM · Claude API · TypeScript",
@@ -40,7 +49,7 @@ export const PROJECTS = [
   },
   {
     name: "Atlas",
-    grid: "B2",
+    grid: "C1",
     glyph: "contours",
     line: "My portfolio as a living topographic map: a WebGL contour field, a career drawn as a GPS route and a globe that flies out of Addis.",
     stack: "WebGL · TanStack Start · Framer Motion",
@@ -49,7 +58,7 @@ export const PROJECTS = [
   },
   {
     name: "GridSense",
-    grid: "C1",
+    grid: "C2",
     glyph: "grid",
     line: "Electricity outage patterns in Addis Ababa from anonymous community reports — a two-stage ML system for outage risk and impact.",
     stack: "Python · two-stage ML · Pandas",
@@ -58,7 +67,7 @@ export const PROJECTS = [
   },
   {
     name: "Herald",
-    grid: "C2",
+    grid: "D1",
     glyph: "signal",
     line: "Stripe-quality webhooks for any app: signed, retried with backoff, observable and replayable.",
     stack: "TypeScript · PostgreSQL · Redis",
@@ -67,7 +76,7 @@ export const PROJECTS = [
   },
   {
     name: "Strata",
-    grid: "D1",
+    grid: "D2",
     glyph: "strata",
     line: "Dig into any repository: a client-side visualiser that turns a repo's whole commit history into readable layers and eras.",
     stack: "React · D3 · Canvas",

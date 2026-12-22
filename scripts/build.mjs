@@ -217,6 +217,19 @@ function wrap(text, max) {
 function glyph(kind, t) {
   // small illustrations, drawn in a 150×150 box
   switch (kind) {
+    case "compare": {
+      // baseline and candidate answers side by side; one row drifts below the threshold
+      const w = [52, 38, 46, 30, 44];
+      let out = `<text x="0" y="8" class="mono" font-size="9" fill="${t.muted}">BASE</text><text x="86" y="8" class="mono" font-size="9" fill="${t.muted}">CAND</text>`;
+      w.forEach((len, i) => {
+        const y = 22 + i * 22, hot = i === 2;
+        out += `<rect x="0" y="${y}" width="${len}" height="8" fill="${t.ink}" fill-opacity=".7"/>`;
+        out += `<rect x="86" y="${y}" width="${hot ? len - 14 : len}" height="8" fill="${hot ? t.accent : t.ink}" fill-opacity="${hot ? 1 : 0.7}"/>`;
+        out += `<line x1="${len + 6}" x2="80" y1="${y + 4}" y2="${y + 4}" stroke="${hot ? t.accent : t.ink}" stroke-opacity="${hot ? 1 : 0.35}" stroke-dasharray="${hot ? "0" : "2 3"}" stroke-width="${hot ? 1.8 : 1}"/>`;
+      });
+      out += `<text x="150" y="140" class="mono" font-size="10" fill="${t.accent}" text-anchor="end">0.74 &lt; 0.80 · 3 → 5 days</text>`;
+      return out;
+    }
     case "spike":
       return `<path d="M0 118 L20 114 L38 117 L56 112 L70 116 L78 40 L86 116 L104 113 L122 116 L150 112" fill="none" stroke="${t.ink}" stroke-width="2"/><path d="M74 80 L78 40 L82 80" fill="none" stroke="${t.accent}" stroke-width="2.6"/><line x1="0" x2="150" y1="90" y2="90" stroke="${t.accent}" stroke-dasharray="4 4" stroke-opacity=".7"/>`;
     case "receipt":
