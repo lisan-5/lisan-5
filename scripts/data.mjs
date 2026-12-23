@@ -4,7 +4,7 @@ export const PERSON = {
   name: "LISANEGEBRIEL",
   surname: "Abay",
   handle: "lisan-5",
-  role: "CTO at Spirit Hero",
+  role: "CTO · Commerce SaaS - Spirit Wear",
   tagline: "Software engineer across AI, backend and full-stack.",
   coords: "9.0300° N · 38.7400° E · 2,355 m",
   home: "Addis Ababa",
@@ -94,7 +94,7 @@ export const ROUTE = [
   { at: "2025", name: "Spotter AI", role: "AI & full-stack engineer" },
   { at: "2026", name: "Theseus Group", role: "Software engineer" },
   { at: "2026", name: "Vivid Insights", role: "AI & full-stack engineer" },
-  { at: "2026", name: "Spirit Hero", role: "Software developer → CTO", kind: "now" },
+  { at: "2026", name: "Commerce SaaS (US)", role: "Full-Stack Developer → CTO", kind: "now" },
 ];
 
 export const LEGEND = [
