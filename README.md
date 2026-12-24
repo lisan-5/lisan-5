@@ -1,3 +1,7 @@
+<p align="right">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=lisan-5&label=Profile%20views&color=9f9f9f&style=flat">
+</p>
+
 <a href="https://www.ligator.tech">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
